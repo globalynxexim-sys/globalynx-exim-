@@ -1,0 +1,2 @@
+import React from 'react'
+export default function Blog(){return (<section className="section"><h2>Industry Insights</h2><div className="grid"><div className="card"><span className="badge">Compliance</span><h3>Understanding Incoterms 2020</h3><p className="muted">A quick guide for buyers and sellers to allocate responsibilities and risks effectively.</p></div><div className="card"><span className="badge">Logistics</span><h3>How to Reduce Lead Times</h3><p className="muted">Optimize your supply chain with consolidation and smart routing.</p></div></div></section>)}
